@@ -1,0 +1,5 @@
+C:\Users\kawano1414\Desktop\WorkPlanner\WorkPlanApp\WorkPlanApp\obj\Debug\net8.0-windows\WorkPlanApp.csproj.AssemblyReference.cache
+C:\Users\kawano1414\Desktop\WorkPlanner\WorkPlanApp\WorkPlanApp\obj\Debug\net8.0-windows\WorkPlanApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kawano1414\Desktop\WorkPlanner\WorkPlanApp\WorkPlanApp\obj\Debug\net8.0-windows\WorkPlanApp.AssemblyInfoInputs.cache
+C:\Users\kawano1414\Desktop\WorkPlanner\WorkPlanApp\WorkPlanApp\obj\Debug\net8.0-windows\WorkPlanApp.AssemblyInfo.cs
+C:\Users\kawano1414\Desktop\WorkPlanner\WorkPlanApp\WorkPlanApp\obj\Debug\net8.0-windows\WorkPlanApp.csproj.CoreCompileInputs.cache
